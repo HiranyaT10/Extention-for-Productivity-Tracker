@@ -37,4 +37,5 @@ Implementing state management using React Hooks to ensure real-time updates betw
 
 #OUTPUT
 
-Image
+<img width="1836" height="1022" alt="image" src="https://github.com/user-attachments/assets/ef8df2f7-0770-4e7f-abff-51abf87c53d7" />
+
